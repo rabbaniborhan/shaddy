@@ -2,9 +2,9 @@
   "name": "shaddy",
   "private": true,
   "scripts": {
-    "build": "turbo build",
-    "dev": "turbo dev",
-    "start": "turbo start",
+    "build": "node init && turbo build",
+    "dev": "node init && turbo dev",
+    "start": "node init && turbo start",
     "lint": "turbo lint",
     "lint:fix": "turbo lint:fix",
     "prepare": "husky",
